@@ -6,9 +6,14 @@
 
 ## 使っている技術
 
-- **TypeScript・React・Next.js・Tailwind CSS** — 技術ブログなどの Web アプリ開発
-- **Python** — CSV の処理や API を使ったデータ確認
-- **JavaScript for Automation（JXA）** — Safari のブックマークなど、macOS での作業の自動化
+- ![TypeScript](https://img.shields.io/badge/TypeScript-235A97?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-12637A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-20232A?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-126B69?style=flat-square&logo=tailwindcss&logoColor=white)\
+  技術ブログなどの Web アプリ開発
+
+- ![Python](https://img.shields.io/badge/Python-285680?style=flat-square&logo=python&logoColor=white)\
+  CSV の処理や API を使ったデータ確認
+
+- ![JavaScript for Automation (JXA)](https://img.shields.io/badge/JavaScript%20for%20Automation%20%28JXA%29-715600?style=flat-square&logo=javascript&logoColor=F7DF1E)\
+  Safari のブックマークなど、macOS での作業の自動化
 
 ## 作ったもの
 
