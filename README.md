@@ -15,6 +15,5 @@
 
 ## 作ったもの
 
-- [tech-blog](https://github.com/ryotaro2598/tech-blog) — Next.js で作った技術ブログ。Qiita の記事も一覧で読めるようにしています。
 - [Safari Bookmark URL Replace](https://github.com/ryotaro2598/safari-bookmark-url-replace) — Safari のブックマークの名前やフォルダ構成を保ったまま、URL を一括で置換する macOS 向けツール。
 - [YouTube Watch Later Checker](https://github.com/ryotaro2598/youtube-watch-later-checker) — YouTube の「後で見る」を書き出した CSV から、再生できない可能性のある動画を絞り込む Python スクリプト。
